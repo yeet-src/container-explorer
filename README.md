@@ -1,3 +1,5 @@
+<!-- yeet:user-friendly-title: Explore running containers -->
+
 # `container-explorer`
 
 > **`docker ps` that you can actually walk around in.** Every running container on the host as a live table — arrow into any one and get a full, self-refreshing inspect: CPU/mem/net sparklines, networks, mounts, ports, the processes really running inside it, and a live log tail. Built as a **yeet** reactive JSX TUI.
